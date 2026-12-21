@@ -32,7 +32,7 @@ pipeline{
     }
   }
 
-  process{
+  post{
     success{
       echo 'successful build'
     }
