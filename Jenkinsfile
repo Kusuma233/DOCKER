@@ -16,7 +16,7 @@ pipeline{
     stage('Compile app.py'){
       steps{
         echo 'compiling app.py'
-        bat '${PYTHON} -m py_compile app.py'
+        bat 'python -m py_compile app.py'
       }
     }
     stage('Tagging and building'){
